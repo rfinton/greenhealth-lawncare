@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreenEdge Lawn Care | Tulsa, OK</title>
+<meta name="description" content="Reliable lawn mowing, fertilization, and landscaping in Tulsa. Get a free quote in 24 hours.">
+<style>
+  :root{--green:#2e7d32;--dark:#1b3a1e;--light:#f3f8f2;--accent:#ffb300;--text:#233;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);line-height:1.6}
+  a{text-decoration:none}
+  .wrap{max-width:1100px;margin:auto;padding:0 20px}
+  header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .logo{font-weight:800;font-size:1.3rem;color:var(--green)}
+  .btn{display:inline-block;background:var(--accent);color:#222;font-weight:700;padding:14px 28px;border-radius:8px;border:0;cursor:pointer;font-size:1rem}
+  .btn:hover{filter:brightness(.95)}
+  .btn.green{background:var(--green);color:#fff}
+  .hero{background:linear-gradient(rgba(27,58,30,.75),rgba(27,58,30,.75)),url('https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1600') center/cover;color:#fff;padding:90px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .hero h1{font-size:2.8rem;line-height:1.15;margin-bottom:16px}
+  .hero p{font-size:1.15rem;margin-bottom:20px}
+  .hero ul{list-style:none;margin-bottom:10px}
+  .hero li:before{content:"✓ ";color:var(--accent);font-weight:700}
+  form{background:#fff;color:var(--text);padding:28px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  form h2{margin-bottom:14px;color:var(--dark)}
+  input,select,textarea{width:100%;padding:12px;margin-bottom:12px;border:1px solid #ccd;border-radius:8px;font:inherit}
+  form .btn{width:100%}
+  section{padding:70px 0}
+  h2.title{text-align:center;font-size:2rem;margin-bottom:10px;color:var(--dark)}
+  .sub{text-align:center;margin-bottom:40px;color:#566}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+  .card{background:#fff;border-radius:12px;padding:28px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+  .card .icon{font-size:2.2rem}
+  .card h3{margin:10px 0 6px;color:var(--green)}
+  .alt{background:var(--light)}
+  .price{font-size:2rem;font-weight:800;color:var(--dark)}
+  .price small{font-size:1rem;font-weight:400}
+  .featured{border:3px solid var(--green)}
+  .steps .num{background:var(--green);color:#fff;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+  .stars{color:var(--accent)}
+  .cta{background:var(--green);color:#fff;text-align:center}
+  .cta h2{font-size:2rem;margin-bottom:10px}
+  .cta .btn{margin-top:18px}
+  footer{background:var(--dark);color:#cdd;text-align:center;padding:28px 0;font-size:.9rem}
+  details{background:#fff;padding:16px 20px;border-radius:8px;margin-bottom:10px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+  summary{font-weight:600;cursor:pointer}
+  @media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.hero h1{font-size:2.1rem}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">🌿 GreenEdge Lawn Care</div>
+    <a class="btn" href="tel:+19185550123">Call (918) 555-0123</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>A Greener, Healthier Lawn — Without Lifting a Finger</h1>
+      <p>Trusted lawn care for Tulsa homeowners. Show up on schedule, every time.</p>
+      <ul>
+        <li>Free, no-obligation quotes</li>
+        <li>Licensed &amp; insured crews</li>
+        <li>100% satisfaction guarantee</li>
+      </ul>
+    </div>
+    <form id="quote" onsubmit="event.preventDefault();alert('Thanks! We will contact you within 24 hours.');this.reset();">
+      <h2>Get Your Free Quote</h2>
+      <input type="text" placeholder="Full name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="email" placeholder="Email">
+      <select required>
+        <option value="">Select a service</option>
+        <option>Weekly Mowing</option>
+        <option>Fertilization &amp; Weed Control</option>
+        <option>Aeration &amp; Overseeding</option>
+        <option>Landscaping / Cleanup</option>
+      </select>
+      <textarea rows="3" placeholder="Address or details (optional)"></textarea>
+      <button class="btn" type="submit">Request My Quote</button>
+    </form>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="title">Our Services</h2>
+    <p class="sub">Everything your yard needs, handled by one team.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🚜</div><h3>Mowing &amp; Edging</h3><p>Clean cuts, crisp edges, and tidy cleanup every visit.</p></div>
+      <div class="card"><div class="icon">🌱</div><h3>Fertilization</h3><p>Seasonal programs that build thick, deep-green turf.</p></div>
+      <div class="card"><div class="icon">🚫</div><h3>Weed Control</h3><p>Pre- and post-emergent treatments to keep weeds out.</p></div>
+      <div class="card"><div class="icon">🍂</div><h3>Aeration &amp; Seeding</h3><p>Revive thin, compacted lawns for stronger growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <h2 class="title">Simple Pricing</h2>
+    <p class="sub">Starting prices for an average-sized lot. Final quote after a quick measurement.</p>
+    <div class="grid">
+      <div class="card"><h3>Basic</h3><div class="price">$40<small>/visit</small></div><p>Mow, trim, edge, blow.</p></div>
+      <div class="card featured"><h3>Complete ⭐</h3><div class="price">$65<small>/visit</small></div><p>Basic + fertilization and weed control program.</p></div>
+      <div class="card"><h3>Premium</h3><div class="price">$95<small>/visit</small></div><p>Complete + aeration, seeding, and seasonal cleanups.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <h2 class="title">How It Works</h2>
+    <p class="sub">Three easy steps to a better lawn.</p>
+    <div class="grid">
+      <div class="card"><div class="num">1</div><h3>Request a quote</h3><p>Fill out the form or call us.</p></div>
+      <div class="card"><div class="num">2</div><h3>Approve your plan</h3><p>We send a clear, fair price within 24 hours.</p></div>
+      <div class="card"><div class="num">3</div><h3>Enjoy your lawn</h3><p>We handle the rest on a reliable schedule.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="title">What Neighbors Say</h2>
+    <p class="sub">Replace with real customer reviews.</p>
+    <div class="grid">
+      <div class="card"><div class="stars">★★★★★</div><p>“Best my yard has looked in years. Always on time.”</p><strong>— Sarah M., Broken Arrow</strong></div>
+      <div class="card"><div class="stars">★★★★★</div><p>“Fair pricing and great communication. Highly recommend.”</p><strong>— David R., Tulsa</strong></div>
+      <div class="card"><div class="stars">★★★★★</div><p>“The weeds are gone and the grass is thick and green.”</p><strong>— Linda P., Jenks</strong></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:760px">
+    <h2 class="title">Frequently Asked Questions</h2>
+    <p class="sub"></p>
+    <details><summary>What areas do you serve?</summary><p>Tulsa, Broken Arrow, Jenks, Owasso, Bixby, and surrounding areas.</p></details>
+    <details><summary>Do I need to sign a contract?</summary><p>No. Cancel anytime with no fees.</p></details>
+    <details><summary>What if it rains on my service day?</summary><p>We reschedule for the next available day at no charge.</p></details>
+    <details><summary>Are you insured?</summary><p>Yes, fully licensed and insured.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ready for the Best Lawn on the Block?</h2>
+    <p>Get your free quote today. Spots fill up fast in spring.</p>
+    <a class="btn" href="#quote">Get My Free Quote</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2026 GreenEdge Lawn Care · Tulsa, OK · (918) 555-0123 · hello@greenedgelawn.com
+  </div>
+</footer>
+
+</body>
+</html>
